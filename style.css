@@ -72,3 +72,38 @@ body {
     border: none;
     cursor: pointer;
 }
+/* ---------- Mobile Responsive ---------- */
+@media (max-width: 768px) {
+
+    /* Stack navbar links nicely */
+    .navbar a {
+        display: inline-block;
+        margin: 8px 10px;
+        font-size: 14px;
+    }
+
+    /* Change 3 columns → 1 column */
+    .container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    /* Fix image height on mobile */
+    .image img {
+        height: auto;
+    }
+
+    /* Make orange box responsive */
+    .content {
+        padding: 20px;
+    }
+
+    .content-box {
+        width: 100%;
+        text-align: center;
+    }
+
+    .content-box button {
+        width: 100%;
+    }
+}
